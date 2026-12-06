@@ -12,17 +12,17 @@ catalog:
   # API. Development and the other CI jobs run on Node.js 26 (`.node-version`).
   "@types/node": ^24.19.0
   # Pinned to the Vitest that vite-plus bundles (see `vitest` below); the coverage provider must match it.
-  "@vitest/coverage-v8": 5.1.0
+  "@vitest/coverage-v8": 5.1.2
   czg: ^1.14.0
   eslint-plugin-regexp: ^3.3.3
   # oxfmt and oxlint follow the versions that ship with vite-plus.
   oxfmt: 0.79.0
   oxlint: 1.94.0
   typescript: ^7.0.2
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
-  vite-plus: 1.7.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
+  vite-plus: 1.9.0
   # Pinned to the Vitest that vite-plus bundles (`vp toolchain vitest`), npm already has a newer one.
-  vitest: 5.1.0
+  vitest: 5.1.2
 
 overrides:
   vite@*: "catalog:"
