@@ -10,7 +10,7 @@ catalog:
   "@mheob/oxlint-config": ^4.1.3
   # The oldest Node.js the package supports (`engines.node`, tested in CI), so the code uses no newer
   # API. Development and the other CI jobs run on Node.js 26 (`.node-version`).
-  "@types/node": ^24.19.0
+  "@types/node": ^26.6.11
   # Pinned to the Vitest that vite-plus bundles (see `vitest` below); the coverage provider must match it.
   "@vitest/coverage-v8": 5.1.2
   czg: ^1.14.0
