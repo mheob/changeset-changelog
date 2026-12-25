@@ -71,7 +71,7 @@ jobs:
       # With changesets it opens or updates the release pull request (`pnpm run version-packages`);
       # without, it publishes the new version to npm (`pnpm run release`).
       - name: Create the release pull request or publish to npm
-        uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         with:
           commit-message: "chore(release): bump version and deploy"
           github-token: ${{ steps.app-token.outputs.token }}
