@@ -19,7 +19,7 @@ catalog:
   oxfmt: 0.79.0
   oxlint: 1.94.0
   typescript: ^7.0.2
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
   vite-plus: 1.9.0
   # Pinned to the Vitest that vite-plus bundles (`vp toolchain vitest`), npm already has a newer one.
   vitest: 5.1.2
