@@ -5,22 +5,22 @@ catalog:
   "@changesets/get-github-info": ^1.0.1
   "@changesets/types": ^7.1.0
   "@commitlint/cli": ^21.3.0
-  "@mheob/commitlint-config": ^3.0.0
-  "@mheob/oxfmt-config": ^1.3.3
-  "@mheob/oxlint-config": ^4.1.3
-  # The oldest Node.js the package supports (`engines.node`, tested in CI), so the code uses no newer
-  # API. Development and the other CI jobs run on Node.js 26 (`.node-version`).
-  "@types/node": ^24.19.5
+  "@mheob/commitlint-config": ^3.0.2
+  "@mheob/oxfmt-config": ^1.3.4
+  "@mheob/oxlint-config": ^5.0.0
+  # Follows the Node.js of development (`.node-version`). The package also supports Node.js 24
+  # (`engines.node`): the types do not flag an API that is newer, only the CI tests on 24.21.0 can.
+  "@types/node": ^26.6.12
   # Pinned to the Vitest that vite-plus bundles (see `vitest` below); the coverage provider must match it.
   "@vitest/coverage-v8": 5.1.2
-  czg: ^1.14.1
+  czg: ^1.14.2
   eslint-plugin-regexp: ^3.3.3
   # oxfmt and oxlint follow the versions that ship with vite-plus.
-  oxfmt: 0.79.0
-  oxlint: 1.94.0
-  typescript: ^7.0.2
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
-  vite-plus: 1.9.0
+  oxfmt: 0.84.0
+  oxlint: 1.99.0
+  typescript: ^7.1.2
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+  vite-plus: 1.12.0
   # Pinned to the Vitest that vite-plus bundles (`vp toolchain vitest`), npm already has a newer one.
   vitest: 5.1.2
 
@@ -37,10 +37,6 @@ blockExoticSubdeps: true
 
 # Refuses a version that is published with less trust than an earlier one (e.g. without provenance).
 trustPolicy: no-downgrade
-trustPolicyExclude:
-  # Pinned by vite-plus 1.7.0. Flagged as a downgrade, but it comes from the same trusted publisher,
-  # repository and release workflow as the versions before it, with provenance.
-  - "tsrs@7.1.0-beta.tsrs2"
 
 # Installs only versions that are at least a day (1440 minutes) old, so a compromised release is
 # usually unpublished before it arrives here. The exceptions are pinned on purpose.

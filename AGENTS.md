@@ -18,7 +18,7 @@ Instructions for coding agents (Claude Code, Codex and others). Users of the pac
   - Every dependency is `"catalog:"` in `package.json`. Versions live only in the catalog.
   - Run `pnpm check:catalog` and `pnpm check:vite-plus` after touching dependencies. The Vite+ versions (`vite-plus`, `vite`, `vitest`, `@vitest/coverage-v8`) move together.
   - `minimumReleaseAge` installs only versions that are at least a day old.
-- **Node.js 26** (`.node-version`) for development and CI. The package supports Node.js 24.21.0 and newer (`engines.node`); CI runs the tests on both. `@types/node` stays on 24, so the code uses no newer API.
+- **Node.js 26** (`.node-version`) for development and CI. The package supports Node.js 24.21.0 and newer (`engines.node`); CI runs the tests on both. `@types/node` follows the development version (26), so the types do not flag an API that Node.js 24 lacks; only the tests on 24.21.0 can.
 - **Git hooks** live in `.vite-hooks/` and are installed by `pnpm install` (`prepare`: `vp config`): commitlint on `commit-msg`, `vp staged` on `pre-commit`, `vp install` on `post-merge` when the lockfile changed.
 
 ## Commands
