@@ -1,5 +1,11 @@
 # @mheob/changeset-changelog
 
+## 3.0.4
+
+### Patch Changes
+
+- [#145](https://github.com/mheob/changeset-changelog/pull/145) ([@mheob](https://github.com/mheob)): Update the development toolchain, including the pinned pnpm version. The generated changelog does not change.
+
 ## 3.0.3
 
 ### Patch Changes
