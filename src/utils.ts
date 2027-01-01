@@ -4,7 +4,7 @@ export const errorMessage = `Please provide a repo to this changelog generator l
 /**
  * Reads the repository (`org/repo`) from the options of the changelog generator.
  *
- * @param options The options from `.changeset/config.json`.
+ * @param options - The options from `.changeset/config.json`.
  * @returns The repository.
  * @throws {Error} When the options name no repository.
  */

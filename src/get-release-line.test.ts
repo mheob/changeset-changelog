@@ -1,5 +1,5 @@
-import { getCommitInfo, getPullRequestInfo } from '@changesets/get-github-info';
 import type { CommitInfo, PullRequestInfo } from '@changesets/get-github-info';
+import { getCommitInfo, getPullRequestInfo } from '@changesets/get-github-info';
 import type { NewChangesetWithCommit } from '@changesets/types';
 import { beforeEach, describe, expect, it, vi } from 'vite-plus/test';
 

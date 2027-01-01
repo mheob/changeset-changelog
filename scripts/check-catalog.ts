@@ -23,7 +23,7 @@ function isJsonObject(value: unknown): value is JsonObject {
 /**
  * Lists the dependencies whose version does not come from the catalog.
  *
- * @param packageJson The parsed package.json.
+ * @param packageJson - The parsed package.json.
  * @returns One `<field>: <dependency> = <spec>` line per violation.
  */
 function findViolations(packageJson: JsonObject): string[] {

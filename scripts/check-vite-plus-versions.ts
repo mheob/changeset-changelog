@@ -35,7 +35,7 @@ function isJsonObject(value: unknown): value is JsonObject {
 /**
  * Reads a package.json.
  *
- * @param path The absolute path of the file.
+ * @param path - The absolute path of the file.
  * @returns The parsed file.
  */
 async function readManifest(path: string): Promise<JsonObject> {
@@ -47,8 +47,8 @@ async function readManifest(path: string): Promise<JsonObject> {
 /**
  * Resolves a package the way `import` does from the given package and reads its name and version.
  *
- * @param fromManifest The package.json of the importing package.
- * @param specifier The name the package is imported by.
+ * @param fromManifest - The package.json of the importing package.
+ * @param specifier - The name the package is imported by.
  * @returns The path of the resolved package.json and the package's name and version.
  */
 async function resolveInstalled(
@@ -67,8 +67,8 @@ async function resolveInstalled(
  * What `vite-plus` declares for one of its dependencies: an exact version, or for `vite` an alias
  * `npm:<name>@<version>`.
  *
- * @param vitePlus The package.json of `vite-plus`.
- * @param dependency The dependency's name.
+ * @param vitePlus - The package.json of `vite-plus`.
+ * @param dependency - The dependency's name.
  * @returns The package name and version it must be installed as.
  */
 function declaredDependency(vitePlus: JsonObject, dependency: string): PackageId {
@@ -87,7 +87,7 @@ function declaredDependency(vitePlus: JsonObject, dependency: string): PackageId
 /**
  * Describes a package as `name@version`.
  *
- * @param id The package.
+ * @param id - The package.
  * @returns The description.
  */
 function label(id: PackageId): string {

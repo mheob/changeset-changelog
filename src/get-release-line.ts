@@ -32,7 +32,7 @@ interface GitHubLinksRequest {
 /**
  * Treats an empty string like a missing one.
  *
- * @param value The string.
+ * @param value - The string.
  * @returns The string, or `undefined` when it is missing or empty.
  */
 function nonEmpty(value: MaybeString): MaybeString {
@@ -42,8 +42,8 @@ function nonEmpty(value: MaybeString): MaybeString {
 /**
  * The link that leads a release line: the pull request's, else the commit's.
  *
- * @param pull The link to the pull request.
- * @param commit The link to the commit.
+ * @param pull - The link to the pull request.
+ * @param commit - The link to the commit.
  * @returns The link, or an empty string when there is neither.
  */
 function getPrOrCommitLink(pull: MaybeString, commit: MaybeString): string {
